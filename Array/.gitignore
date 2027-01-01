@@ -1,0 +1,7 @@
+# C++ executable files
+*.exe
+*.out
+*.o
+
+# Temporary files
+*.tmp
